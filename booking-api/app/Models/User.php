@@ -32,7 +32,7 @@ class User extends Authenticatable
         ];
     }
 
-    public function bookings(): HasMay
+    public function bookings(): HasMany
     {
         return $this->hasMany(Booking::class);
     }
